@@ -1,0 +1,5 @@
+defaults:
+  - params
+  - _self_
+
+task_name: pick-out-of-hole-v2

@@ -1,0 +1,12 @@
+pretrained/
+mujoco-py/
+wandb/
+
+**/__pycache__/
+
+envs/
+
+expert_demos/metaworld
+
+src/csv_output/
+src/exp_local/
